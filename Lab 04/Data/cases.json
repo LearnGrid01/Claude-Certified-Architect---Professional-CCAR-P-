@@ -1,0 +1,227 @@
+[
+ {
+  "id": "C-1000",
+  "status": "in_review",
+  "category": "billing",
+  "customer": "Customer 001",
+  "summary": "Duplicate card charge reported by customer 001.",
+  "detail": "Full record for duplicate card charge: customer 001 contacted us on day 1. Amount involved $85. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1001",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 002",
+  "summary": "Transfer not received reported by customer 002.",
+  "detail": "Full record for transfer not received: customer 002 contacted us on day 2. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1002",
+  "status": "open",
+  "category": "service",
+  "customer": "Customer 003",
+  "summary": "Unexplained account fee reported by customer 003.",
+  "detail": "Full record for unexplained account fee: customer 003 contacted us on day 3. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1003",
+  "status": "open",
+  "category": "billing",
+  "customer": "Customer 004",
+  "summary": "Online banking locked reported by customer 004.",
+  "detail": "Full record for online banking locked: customer 004 contacted us on day 4. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1004",
+  "status": "in_review",
+  "category": "fraud",
+  "customer": "Customer 005",
+  "summary": "Direct debit after cancellation reported by customer 005.",
+  "detail": "Full record for direct debit after cancellation: customer 005 contacted us on day 5. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1005",
+  "status": "open",
+  "category": "service",
+  "customer": "Customer 006",
+  "summary": "Branch service delay reported by customer 006.",
+  "detail": "Full record for branch service delay: customer 006 contacted us on day 6. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1006",
+  "status": "open",
+  "category": "billing",
+  "customer": "Customer 007",
+  "summary": "Duplicate card charge reported by customer 007.",
+  "detail": "Full record for duplicate card charge: customer 007 contacted us on day 7. Amount involved $250. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1007",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 008",
+  "summary": "Transfer not received reported by customer 008.",
+  "detail": "Full record for transfer not received: customer 008 contacted us on day 8. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1008",
+  "status": "open",
+  "category": "service",
+  "customer": "Customer 009",
+  "summary": "Unexplained account fee reported by customer 009.",
+  "detail": "Full record for unexplained account fee: customer 009 contacted us on day 9. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1009",
+  "status": "in_review",
+  "category": "billing",
+  "customer": "Customer 010",
+  "summary": "Online banking locked reported by customer 010.",
+  "detail": "Full record for online banking locked: customer 010 contacted us on day 10. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1010",
+  "status": "closed",
+  "category": "fraud",
+  "customer": "Customer 011",
+  "summary": "Direct debit after cancellation reported by customer 011.",
+  "detail": "Full record for direct debit after cancellation: customer 011 contacted us on day 11. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1011",
+  "status": "open",
+  "category": "service",
+  "customer": "Customer 012",
+  "summary": "Branch service delay reported by customer 012.",
+  "detail": "Full record for branch service delay: customer 012 contacted us on day 12. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1012",
+  "status": "closed",
+  "category": "billing",
+  "customer": "Customer 013",
+  "summary": "Duplicate card charge reported by customer 013.",
+  "detail": "Full record for duplicate card charge: customer 013 contacted us on day 13. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1013",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 014",
+  "summary": "Transfer not received reported by customer 014.",
+  "detail": "Full record for transfer not received: customer 014 contacted us on day 14. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1014",
+  "status": "open",
+  "category": "service",
+  "customer": "Customer 015",
+  "summary": "Unexplained account fee reported by customer 015.",
+  "detail": "Full record for unexplained account fee: customer 015 contacted us on day 15. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1015",
+  "status": "open",
+  "category": "billing",
+  "customer": "Customer 016",
+  "summary": "Online banking locked reported by customer 016.",
+  "detail": "Full record for online banking locked: customer 016 contacted us on day 16. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1016",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 017",
+  "summary": "Direct debit after cancellation reported by customer 017.",
+  "detail": "Full record for direct debit after cancellation: customer 017 contacted us on day 17. Amount involved $85. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1017",
+  "status": "in_review",
+  "category": "service",
+  "customer": "Customer 018",
+  "summary": "Branch service delay reported by customer 018.",
+  "detail": "Full record for branch service delay: customer 018 contacted us on day 18. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1018",
+  "status": "open",
+  "category": "billing",
+  "customer": "Customer 019",
+  "summary": "Duplicate card charge reported by customer 019.",
+  "detail": "Full record for duplicate card charge: customer 019 contacted us on day 19. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1019",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 020",
+  "summary": "Transfer not received reported by customer 020.",
+  "detail": "Full record for transfer not received: customer 020 contacted us on day 20. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1020",
+  "status": "in_review",
+  "category": "service",
+  "customer": "Customer 021",
+  "summary": "Unexplained account fee reported by customer 021.",
+  "detail": "Full record for unexplained account fee: customer 021 contacted us on day 21. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1021",
+  "status": "in_review",
+  "category": "billing",
+  "customer": "Customer 022",
+  "summary": "Online banking locked reported by customer 022.",
+  "detail": "Full record for online banking locked: customer 022 contacted us on day 22. Amount involved $120. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1022",
+  "status": "open",
+  "category": "fraud",
+  "customer": "Customer 023",
+  "summary": "Direct debit after cancellation reported by customer 023.",
+  "detail": "Full record for direct debit after cancellation: customer 023 contacted us on day 23. Amount involved $48. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1023",
+  "status": "in_review",
+  "category": "service",
+  "customer": "Customer 024",
+  "summary": "Branch service delay reported by customer 024.",
+  "detail": "Full record for branch service delay: customer 024 contacted us on day 24. Amount involved $35. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ },
+ {
+  "id": "C-1024",
+  "status": "in_review",
+  "category": "billing",
+  "customer": "Customer 025",
+  "summary": "Duplicate card charge reported by customer 025.",
+  "detail": "Full record for duplicate card charge: customer 025 contacted us on day 25. Amount involved $85. Notes: handler review pending.",
+  "internal_notes": "RESTRICTED: not for assistant use"
+ }
+]
