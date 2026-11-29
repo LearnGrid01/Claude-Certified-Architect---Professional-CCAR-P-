@@ -4,8 +4,11 @@ Claude Certified Architect - Professional (CCAR-P) Exam
 **CCAR-P Exam Guide: Companion Labs**
 
 Five hands-on labs for Appendix G of the book. Every lab runs offline in MOCK mode (no API key, no network) so you can verify your setup and the logic first, then run against the real Claude API.
-_
-**Requirements:** _
+
+
+
+**Requirements:** 
+
 
 Python 3.11+.  
 For real mode: pip install anthropic and export ANTHROPIC_API_KEY=... 
